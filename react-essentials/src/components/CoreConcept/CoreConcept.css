@@ -1,0 +1,17 @@
+#core-concepts{
+  padding: 2rem;
+  border-radius: 6px;
+  background-color: #140524;
+  box-shadow:  0 2px 8px (0,0,0,0.4);
+}
+#core-concepts ul{
+  list-style: none;
+  padding:0;
+  display: flex;
+  gap: 1rem;
+}
+#core-concepts li {
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 200px;
+}
